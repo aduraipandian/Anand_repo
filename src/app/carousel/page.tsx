@@ -5,10 +5,7 @@ export default function CarouselPage() {
     <main>
       <p className="eyebrow">Carousel</p>
       <h1>Walk the two paths</h1>
-      <p className="lede">
-        Seven slides. Use Next until the caveat. The pictures are a village metaphor for time and
-        growth.
-      </p>
+      <p className="lede">Seven pictures. Use Next until the last one.</p>
       <Carousel />
     </main>
   );

@@ -3,8 +3,8 @@ import Link from "next/link";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Seedpath",
-  description: "One money idea, one quiet picture, for young adults in India.",
+  title: "RupeeWise",
+  description: "Personal finance, simply explained. Big ideas. Little pictures.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -13,19 +13,22 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <header className="site-header">
           <Link className="brand" href="/">
-            Seedpath
+            <img src="/images/rupee/logo.jpg" alt="" />
+            <span>
+              RupeeWise
+              <small>Personal Finance, Simply Explained.</small>
+            </span>
           </Link>
           <nav className="nav" aria-label="Primary">
-            <Link href="/sketch">Sketch</Link>
-            <Link href="/carousel">Carousel</Link>
-            <Link href="/video">Video</Link>
+            <Link href="/compound">The example</Link>
+            <Link href="/#topics">Topics</Link>
           </nav>
         </header>
         {children}
         <footer className="site-footer">
           <p>
-            Seedpath is education, not personal investment advice. Numbers on this site are
-            illustrations with stated assumptions, not promised returns.
+            RupeeWise is education, not personal investment advice. Numbers are illustrations, not
+            promised returns.
           </p>
         </footer>
       </body>

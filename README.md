@@ -1,8 +1,8 @@
-# Seedpath
+# RupeeWise
 
-One personal finance example: who finishes with more money at 60, the person who invests for 10 early years, or the person who invests for 30 later years.
+Personal finance, simply explained. Big ideas. Little pictures.
 
-The same example is on the site as a sketch, a carousel, and a short illustrated sequence.
+This site currently has one example: Person A invests Rs 1,00,000 a month from age 20 to 30, then stops. Person B invests the same amount from age 30 to 60. At a 12% yearly illustration, Person A finishes with about Rs 82.70 crore and Person B with about Rs 34.95 crore.
 
 ## Run locally
 
@@ -13,6 +13,4 @@ npm run dev
 
 Open `http://localhost:3000`.
 
-## Guardrail
-
-This is education, not personal investment advice. The 12% return is an illustration, not a promise.
+This is education, not personal investment advice.
